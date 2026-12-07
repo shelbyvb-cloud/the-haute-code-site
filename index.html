@@ -112,7 +112,17 @@
   .foot a { color:var(--black); }
   .foot-logo { font-family:Jost, sans-serif; font-weight:500; letter-spacing:0.3em; color:var(--black); margin-bottom:12px; }
   .foot p { margin-top:8px; }
-  .comeback { background:var(--cherry); color:var(--white); text-align:center; font-size:13px; padding:10px 16px; }
+  /* COMEBACK START */
+  .comeback { position:relative; overflow:hidden; background:#9E1B26; color:#FFFFFF; padding:18px 24px 20px; font-size:15px; text-align:center; }
+  .comeback strong { display:block; font-family:"Bodoni Moda", serif; font-style:italic; font-weight:400; font-size:26px; line-height:1.12; margin-bottom:6px; }
+  .comeback .go { display:inline-block; background:#FFFFFF; color:#9E1B26; border-radius:30px; padding:10px 26px; font-weight:500; font-size:13px; letter-spacing:0.14em; margin-top:12px; text-decoration:none; }
+  .sash { position:absolute; top:0; right:0; width:220px; height:220px; overflow:hidden; pointer-events:none; z-index:50; }
+  .sash span { position:absolute; top:58px; right:-62px; width:300px; transform:rotate(45deg); background:#FFFFFF; color:#9E1B26; text-align:center; font-family:Jost, sans-serif; font-weight:600; font-size:11px; letter-spacing:0.16em; padding:7px 0; }
+  .cb-bar { position:fixed; top:0; left:0; right:0; z-index:60; background:#9E1B26; color:#FFFFFF; display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 16px; font-size:13px; transform:translateY(-100%); transition:transform .25s; }
+  .cb-bar.on { transform:none; }
+  .cb-bar a { background:#FFFFFF; color:#9E1B26; border-radius:20px; padding:6px 14px; font-weight:500; font-size:12px; letter-spacing:0.12em; text-decoration:none; white-space:nowrap; }
+  @media (max-width:560px){ .comeback{padding:18px 20px 20px} .comeback strong{font-size:24px} .sash{width:150px;height:150px} .sash span{top:36px;right:-66px;font-size:9px;letter-spacing:0.12em;padding:6px 0} }
+  /* COMEBACK END */
   .btn { display:block; width:100%; margin-top:16px; background:var(--cherry); color:var(--white); text-decoration:none; text-align:center; font-weight:500; font-size:15px; letter-spacing:0.12em; text-transform:uppercase; padding:17px 20px; border-radius:40px; border:0; cursor:pointer; }
   .hint { font-size:13px; color:var(--muted); margin-top:6px; }
   .after { margin-top:12px; font-size:14px; color:var(--muted); }
@@ -278,7 +288,16 @@
 </head>
 <body>
 
-<!-- COMEBACK BANNER goes here Dec 28 to Jan 6. Copy is in WEBSITE_AUDIT Part 10, kept out of this file so nothing mentions it before Dec 28. -->
+<!-- COMEBACK START -->
+<div class="comeback" id="comeback">
+  <div class="sash" aria-hidden="true"><span>LIMITED TIME DISCOUNT</span></div>
+  <strong>The Comeback:<br>hauter than ever.</strong>
+  Up to 2 months free. Ends Jan 6.<br>
+  <a class="go" href="#apply">APPLY NOW</a>
+</div>
+<div class="cb-bar" id="cb-bar"><span>The Comeback: up to 2 months free</span><a href="#apply">APPLY</a></div>
+<script>(function(){var s=document.getElementById('comeback'),b=document.getElementById('cb-bar');if(!s||!b)return;function f(){b.classList.toggle('on',s.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',f,{passive:true});f();})();</script>
+<!-- COMEBACK END -->
 <header class="logo" aria-label="The Haute Code">THE HAUTE CODE</header>
 <p class="eyebrow">1:1 body recomp coaching for women</p>
 
@@ -365,7 +384,7 @@
     <div class="worry"><h3>“I don't want to look like a bodybuilder.”</h3><p>You won't. Competing taught me how to build a body. Your plan is built for the body you want, with real food and your real life.</p></div>
     <div class="worry"><h3>“I have a demanding job.”</h3><p>That's who I built this for. Everything's in 1 app: 1 check-in a week, reminders you set, and me a DM away. Your meal guidance is planned around your trips, holidays and office parties. We plan ahead, so the hard weeks don't knock you off track. It fits around your calendar.</p></div>
     <div class="worry"><h3>“What if I finally get there and lose it again?”</h3><p>That's the fear I hear most. Getting there is half of it. Once you hit your goal, we keep going: through the holidays, the trips and the stressful weeks, until keeping it is just how you live.</p></div>
-    <div class="worry"><h3>“What does it cost?”</h3><p>Less than lunch a day. You can pay monthly, or split it with Affirm or Klarna at checkout. Every plan is 1:1, and you'll know every number before you say yes.</p></div>
+    <div class="worry"><h3>“What does it cost?”</h3><p>Less than lunch a day. You can pay monthly, or split it with Affirm or Klarna at checkout. Every plan is 1:1, and you'll know every number before you say yes.<span class="cb-cost"> Through Wed, Jan 6 at midnight, you get 7 months for the price of 6, or 14 months for the price of 12. Plus my first ebook, free the day it drops.</span></p></div>
   </section>
   <section class="faq wrap" id="faq">
     <h2>Questions</h2>
