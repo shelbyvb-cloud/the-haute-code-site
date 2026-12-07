@@ -123,6 +123,15 @@
   .cb-bar:not(.on) { visibility:hidden; transition:transform .25s, visibility 0s .25s; }
   .cb-bar a { background:#FFFFFF; color:#9E1B26; border-radius:20px; padding:6px 14px; font-weight:500; font-size:12px; letter-spacing:0.12em; text-decoration:none; white-space:nowrap; }
   @media (max-width:560px){ .comeback{padding:18px 20px 20px} .comeback strong{font-size:24px} .sash{width:140px;height:140px} .sash span{top:42px;right:-56px;width:220px;font-size:9.5px;letter-spacing:0.1em;padding:6px 0} }
+  .comeback .eb { display:block; font-family:Jost, sans-serif; font-weight:500; font-size:11px; letter-spacing:0.28em; margin-bottom:8px; }
+  .comeback strong { font-style:normal; font-size:32px; }
+  .comeback strong em { font-style:italic; }
+  .comeback .sub2 { font-size:14px; }
+  .comeback .go { padding:14px 32px; }
+  .cb-bar { padding:8px 12px 8px 16px; font-size:14px; }
+  .cb-bar b { font-weight:600; }
+  .cb-bar a { padding:12px 20px; }
+  @media (max-width:560px){ .comeback{padding:22px 20px} .comeback strong{font-size:28px} }
   /* COMEBACK END */
   .btn { display:block; width:100%; margin-top:16px; background:var(--cherry); color:var(--white); text-decoration:none; text-align:center; font-weight:500; font-size:15px; letter-spacing:0.12em; text-transform:uppercase; padding:17px 20px; border-radius:40px; border:0; cursor:pointer; }
   .hint { font-size:13px; color:var(--muted); margin-top:6px; }
@@ -292,11 +301,12 @@
 <!-- COMEBACK START -->
 <div class="comeback" id="comeback">
   <div class="sash" aria-hidden="true"><span>LIMITED TIME DISCOUNT</span></div>
-  <strong>The Comeback:<br>hauter than ever.</strong>
-  Up to 2 months free. Ends Jan 6.<br>
+  <span class="eb">THE COMEBACK</span>
+  <strong>Up to 2 months <em>free.</em></strong>
+  <span class="sub2">Hauter than ever. Ends Jan 6.</span><br>
   <a class="go" href="#apply">APPLY NOW</a>
 </div>
-<div class="cb-bar" id="cb-bar"><span>The Comeback: up to 2 months free</span><a href="#apply">APPLY</a></div>
+<div class="cb-bar" id="cb-bar"><span><b>Up to 2 months free.</b> Ends Jan 6.</span><a href="#apply">APPLY</a></div>
 <script>(function(){var s=document.getElementById('comeback'),b=document.getElementById('cb-bar');if(!s||!b)return;function f(){b.classList.toggle('on',s.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',f,{passive:true});f();})();</script>
 <!-- COMEBACK END -->
 <header class="logo" aria-label="The Haute Code">THE HAUTE CODE</header>
@@ -385,7 +395,7 @@
     <div class="worry"><h3>“I don't want to look like a bodybuilder.”</h3><p>You won't. Competing taught me how to build a body. Your plan is built for the body you want, with real food and your real life.</p></div>
     <div class="worry"><h3>“I have a demanding job.”</h3><p>That's who I built this for. Everything's in 1 app: 1 check-in a week, reminders you set, and me a DM away. Your meal guidance is planned around your trips, holidays and office parties. We plan ahead, so the hard weeks don't knock you off track. It fits around your calendar.</p></div>
     <div class="worry"><h3>“What if I finally get there and lose it again?”</h3><p>That's the fear I hear most. Getting there is half of it. Once you hit your goal, we keep going: through the holidays, the trips and the stressful weeks, until keeping it is just how you live.</p></div>
-    <div class="worry"><h3>“What does it cost?”</h3><p>Less than lunch a day. You can pay monthly, or split it with Affirm or Klarna at checkout. Every plan is 1:1, and you'll know every number before you say yes.<span class="cb-cost"> Through Wed, Jan 6 at midnight, you get 7 months for the price of 6, or 14 months for the price of 12. Plus my first ebook, free the day it drops.</span></p></div>
+    <div class="worry"><h3>“What does it cost?”</h3><p>Less than lunch a day. You can pay monthly, or split it with Affirm or Klarna at checkout. Every plan is 1:1, and you'll know every number before you say yes.<span class="cb-cost"> Through Wed, Jan 6 at midnight, pay for 6 months and get 7, or pay for 12 and get 14. Monthly plans don't get free months. Plus my first ebook, free the day it drops.</span></p></div>
   </section>
   <section class="faq wrap" id="faq">
     <h2>Questions</h2>
