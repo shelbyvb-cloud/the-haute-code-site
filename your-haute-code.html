@@ -684,6 +684,8 @@
     var flat=[].concat.apply([],ans).join('');
     var summary='Loudest: '+top+' ('+r.n+'). C '+sc.C+'/12, O '+sc.O+'/12, D '+sc.D+'/12, E '+sc.E+'/12.';
     window.QZ={first_name:who.first_name,email:who.email,phone:who.phone,summary:summary,loudest:r.n};
+    try{var kf=new URLSearchParams({email_address:who.email,first_name:who.first_name,'fields[phone]':who.phone||'','fields[loudest_area]':r.n,'fields[quiz_c]':sc.C,'fields[quiz_o]':sc.O,'fields[quiz_d]':sc.D,'fields[quiz_e]':sc.E});
+      fetch('https://app.kit.com/forms/10300465/subscriptions',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:kf.toString()}).catch(function(){});}catch(x){}
     post({'form-name':'quiz-result',first_name:who.first_name,email:who.email,phone:who.phone,loudest:top,c:sc.C,o:sc.O,d:sc.D,e:sc.E,answers:flat});
     document.getElementById('qz').hidden=true; res.hidden=false; document.getElementById('sales').hidden=false; window.scrollTo(0,0);
   }
