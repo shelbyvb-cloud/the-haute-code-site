@@ -314,6 +314,16 @@
   .qz-path p{font-size:14px;margin-top:6px}
   .qz-watch{font-family:"Bodoni Moda",serif;font-weight:400;font-size:30px;margin:36px 0 0}
 
+.qz-offer{background:#F1D5D6;padding:32px 24px;margin:32px 0;text-align:center}
+.qz-offer img{display:block;width:180px;height:auto;margin:16px auto;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.qz-offer h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:26px;margin:8px 0 12px}
+.qz-offer p{max-width:440px;margin:0 auto 12px;line-height:1.55}
+.qz-offer .qz-price{font-family:Jost,sans-serif;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:16px auto}
+.qz-offer .qz-pg{font-family:'Bodoni Moda',serif;font-style:italic;color:#9E1B26;font-size:19px}
+.qz-offer ul.qz-inc{list-style:none;padding:0;max-width:420px;margin:8px auto 4px;text-align:left}
+.qz-offer ul.qz-inc li{padding:10px 0;border-bottom:1px solid rgba(158,27,38,.18);line-height:1.45}
+.qz-offer ul.qz-inc li span{color:#6b6b6b;white-space:nowrap}
+
 </style>
 </head>
 <body>
@@ -327,7 +337,6 @@
       <p class="qz-eb">For women in their 30s</p>
       <h1>Your <em>Haute</em> Code</h1>
       <p class="qz-lede">You want to lose fat and build muscle. Find out what's holding your body back, and the 1 thing to do this week.</p>
-      <p class="qz-plus">Plus my free ebook, <b>Haute Dose: Body Recomp</b>, sent to your inbox.</p>
       <p class="qz-meta">24 QUICK TAPS · ABOUT 5 MINUTES · FREE</p>
       <button type="button" class="btn" data-go="gate">Start</button>
     </div>
@@ -343,8 +352,8 @@
   <div class="qz-scr" data-s="gate" hidden>
     <div class="qz-bar"><i></i></div>
     <div class="qz-step"><span>BEFORE YOU START</span></div>
-    <h2>Where should I send your <em>ebook?</em></h2>
-    <p class="qz-sub">Your result shows up right here the second you finish. Haute Dose lands in your inbox at the same time.</p>
+    <h2>Where should I send your <em>results?</em></h2>
+    <p class="qz-sub">Your result shows up right here the second you finish. I'll email you a copy too, so you can come back to it.</p>
     <form id="qz-gate" name="quiz" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
       <input type="hidden" name="form-name" value="quiz">
       <p hidden><label>Leave this empty <input name="bot-field"></label></p>
@@ -354,9 +363,9 @@
       <input id="qz-em" type="email" name="email" autocomplete="email" inputmode="email" required>
       <label class="f" for="qz-ph">PHONE (OPTIONAL)</label>
       <input id="qz-ph" type="tel" name="phone" autocomplete="tel" inputmode="tel">
-      <p class="qz-err" hidden>Add your first name and a real email so I can send your ebook.</p>
+      <p class="qz-err" hidden>Add your first name and a real email so I can send your results.</p>
       <button type="submit" class="btn">Start the quiz</button>
-      <p class="qz-fine">You'll get Haute Dose and emails from me. Unsubscribe anytime. No calls. <a href="privacy.html">Privacy</a></p>
+      <p class="qz-fine">You'll get your results and emails from me. Unsubscribe anytime. No calls. <a href="privacy.html">Privacy</a></p>
     </form>
   </div>
 
@@ -381,12 +390,27 @@
   <div class="qz-bars r-bars"></div>
   <div class="qz-first"><b>YOUR FIRST STEP THIS WEEK</b><p class="r-f"></p></div>
   <div class="qz-path"><div class="p"><span>C</span><span>O</span><span>D</span><span>E</span></div><p>Every woman I coach goes in this order. That's why it works.</p></div>
+  <div class="qz-offer">
+    <p class="qz-eb">Not ready for 1:1 yet?</p>
+    <h2>Take your results and follow the 4&nbsp;week plan yourself</h2>
+    <p class="qz-pg r-page"></p>
+    <img src="img/haute-dose-cover.jpg" alt="Haute Dose: Body Recomp Ebook cover" width="300" height="388" loading="lazy">
+    <p>The same first 4 weeks my 1:1 clients start with. Steps, finally in the right order.</p>
+    <ul class="qz-inc">
+      <li>Your plate guide. No tracking, no calorie math <span>(p. 11)</span></li>
+      <li>How I'd train this month <span>(p. 12)</span></li>
+      <li>The minimum plan, for rough weeks <span>(p. 13)</span></li>
+      <li>Your 4 weeks plus a scorecard <span>(p. 14 to 16)</span></li>
+    </ul>
+    <p class="qz-price">$9.99 · Instant PDF · Yours to keep</p>
+    <a class="btn" href="https://the-haute-code.kit.com/products/haute-dose" id="buy" target="_blank" rel="noopener">Get my 4 weeks</a>
+  </div>
   <h2 class="qz-watch">Watch this <em>first</em></h2>
   <div class="video" id="vsl" data-src="img/vsl.mp4" role="button" tabindex="0" aria-label="Play the video">
       <p class="cover-a"><span class="cover-logo">THE HAUTE CODE</span>Here's how to get<br>the body without<br>giving up your <em>life.</em></p>
       <span class="playwrap"><span class="playbtn" aria-hidden="true"></span><span class="pill">WATCH FIRST, 3 MIN</span></span>
     </div>
-  <p class="creds">I'm NASM certified and trained in gut and hormone health. I've earned 2 bodybuilding pro cards and took 2nd at the IPE Worlds.</p>
+  <p class="creds">I've trained and coached women for 10 years. I'm NASM certified and trained in gut and hormone health. I've earned 2 bodybuilding pro cards and took 2nd at the IPE Worlds.</p>
   <a class="btn" href="#apply">Apply for 1:1 coaching</a>
   <p class="after">Answer a few questions, and I'll reach out to you myself.</p>
 </section>
@@ -673,22 +697,31 @@
     STEPS.forEach(function(s,i){ans[i].forEach(function(v){sc[s.l]+=v;});});
     var order=['C','O','D','E'], top='C';
     order.forEach(function(k){if(sc[k]>sc[top])top=k;});
-    var r=RES[top], res=document.getElementById('res');
+    showRes(top,sc,who);
+    var r=RES[top];
+    try{localStorage.setItem('hc_quiz',JSON.stringify({top:top,sc:sc,who:{first_name:who.first_name,email:who.email,phone:who.phone}}));}catch(x){}
+    var flat=[].concat.apply([],ans).join('');
+    var summary='Loudest: '+top+' ('+r.n+'). C '+sc.C+'/12, O '+sc.O+'/12, D '+sc.D+'/12, E '+sc.E+'/12.';
+    try{var kf=new URLSearchParams({email_address:who.email,first_name:who.first_name,'fields[phone]':who.phone||'','fields[loudest_area]':r.n,'fields[quiz_c]':sc.C,'fields[quiz_o]':sc.O,'fields[quiz_d]':sc.D,'fields[quiz_e]':sc.E});
+      fetch('https://app.kit.com/forms/10300465/subscriptions',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:kf.toString()}).catch(function(){});}catch(x){}
+    post({'form-name':'quiz-result',first_name:who.first_name,email:who.email,phone:who.phone,loudest:top,c:sc.C,o:sc.O,d:sc.D,e:sc.E,answers:flat});
+  }
+  function showRes(top,sc,who){
+    var order=['C','O','D','E'], r=RES[top], res=document.getElementById('res');
     res.querySelector('.r-h').innerHTML=r.h;
     res.querySelector('.r-w').textContent=r.w;
     res.querySelector('.r-f').textContent=r.f;
+    var pg={C:6,O:7,D:8,E:9}, lead={C:'Your energy is loudest',O:'Your gut is loudest',D:'Your stress and cravings are loudest',E:"Your training isn't showing yet"};
+    var po=res.querySelector('.r-page'); if(po) po.textContent=lead[top]+', so page '+pg[top]+' is yours.';
     var bars='';
     order.forEach(function(k){var v=sc[k],w=v<=3?'quiet':(v<=7?'showing up':'loud'),pct=Math.max(8,Math.round(v/12*100));
       bars+='<div class="qz-row"><span class="l">'+NAMES[k]+'</span><span class="qz-trk"><i style="width:'+pct+'%"></i></span><span class="w">'+w+'</span></div>';});
     res.querySelector('.r-bars').innerHTML=bars;
-    var flat=[].concat.apply([],ans).join('');
     var summary='Loudest: '+top+' ('+r.n+'). C '+sc.C+'/12, O '+sc.O+'/12, D '+sc.D+'/12, E '+sc.E+'/12.';
     window.QZ={first_name:who.first_name,email:who.email,phone:who.phone,summary:summary,loudest:r.n};
-    try{var kf=new URLSearchParams({email_address:who.email,first_name:who.first_name,'fields[phone]':who.phone||'','fields[loudest_area]':r.n,'fields[quiz_c]':sc.C,'fields[quiz_o]':sc.O,'fields[quiz_d]':sc.D,'fields[quiz_e]':sc.E});
-      fetch('https://app.kit.com/forms/10300465/subscriptions',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:kf.toString()}).catch(function(){});}catch(x){}
-    post({'form-name':'quiz-result',first_name:who.first_name,email:who.email,phone:who.phone,loudest:top,c:sc.C,o:sc.O,d:sc.D,e:sc.E,answers:flat});
     document.getElementById('qz').hidden=true; res.hidden=false; document.getElementById('sales').hidden=false; window.scrollTo(0,0);
   }
+  try{var saved=JSON.parse(localStorage.getItem('hc_quiz')||'null'); if(saved&&saved.top&&RES[saved.top]&&!/[?&]retake/.test(location.search)) showRes(saved.top,saved.sc,saved.who||{});}catch(x){}
 })();
 </script>
 

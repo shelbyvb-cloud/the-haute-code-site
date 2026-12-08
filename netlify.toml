@@ -3,8 +3,13 @@
   command = ""
 
 [[redirects]]
+  from = "/files/haute-dose-body-recomp-ebook.pdf"
+  to = "https://the-haute-code.kit.com/products/haute-dose"
+  status = 302
+
+[[redirects]]
   from = "/haute-dose"
-  to = "/files/haute-dose-body-recomp-ebook.pdf"
+  to = "https://the-haute-code.kit.com/products/haute-dose"
   status = 302
 
 [[headers]]
