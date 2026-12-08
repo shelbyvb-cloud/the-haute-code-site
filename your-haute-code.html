@@ -314,6 +314,12 @@
   .qz-path p{font-size:14px;margin-top:6px}
   .qz-watch{font-family:"Bodoni Moda",serif;font-weight:400;font-size:30px;margin:36px 0 0}
 
+.qz-offer{background:#F1D5D6;padding:32px 24px;margin:32px 0;text-align:center}
+.qz-offer img{display:block;width:180px;height:auto;margin:16px auto;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+.qz-offer h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:26px;margin:8px 0 12px}
+.qz-offer p{max-width:440px;margin:0 auto 12px;line-height:1.55}
+.qz-offer .qz-price{font-family:Jost,sans-serif;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:16px auto}
+
 </style>
 </head>
 <body>
@@ -327,7 +333,6 @@
       <p class="qz-eb">For women in their 30s</p>
       <h1>Your <em>Haute</em> Code</h1>
       <p class="qz-lede">You want to lose fat and build muscle. Find out what's holding your body back, and the 1 thing to do this week.</p>
-      <p class="qz-plus">Plus my free ebook, <b>Haute Dose: Body Recomp</b>, sent to your inbox.</p>
       <p class="qz-meta">24 QUICK TAPS · ABOUT 5 MINUTES · FREE</p>
       <button type="button" class="btn" data-go="gate">Start</button>
     </div>
@@ -343,8 +348,8 @@
   <div class="qz-scr" data-s="gate" hidden>
     <div class="qz-bar"><i></i></div>
     <div class="qz-step"><span>BEFORE YOU START</span></div>
-    <h2>Where should I send your <em>ebook?</em></h2>
-    <p class="qz-sub">Your result shows up right here the second you finish. Haute Dose lands in your inbox at the same time.</p>
+    <h2>Where should I send your <em>results?</em></h2>
+    <p class="qz-sub">Your result shows up right here the second you finish. I'll email you a copy too, so you can come back to it.</p>
     <form id="qz-gate" name="quiz" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
       <input type="hidden" name="form-name" value="quiz">
       <p hidden><label>Leave this empty <input name="bot-field"></label></p>
@@ -354,9 +359,9 @@
       <input id="qz-em" type="email" name="email" autocomplete="email" inputmode="email" required>
       <label class="f" for="qz-ph">PHONE (OPTIONAL)</label>
       <input id="qz-ph" type="tel" name="phone" autocomplete="tel" inputmode="tel">
-      <p class="qz-err" hidden>Add your first name and a real email so I can send your ebook.</p>
+      <p class="qz-err" hidden>Add your first name and a real email so I can send your results.</p>
       <button type="submit" class="btn">Start the quiz</button>
-      <p class="qz-fine">You'll get Haute Dose and emails from me. Unsubscribe anytime. No calls. <a href="privacy.html">Privacy</a></p>
+      <p class="qz-fine">You'll get your results and emails from me. Unsubscribe anytime. No calls. <a href="privacy.html">Privacy</a></p>
     </form>
   </div>
 
@@ -381,6 +386,14 @@
   <div class="qz-bars r-bars"></div>
   <div class="qz-first"><b>YOUR FIRST STEP THIS WEEK</b><p class="r-f"></p></div>
   <div class="qz-path"><div class="p"><span>C</span><span>O</span><span>D</span><span>E</span></div><p>Every woman I coach goes in this order. That's why it works.</p></div>
+  <div class="qz-offer">
+    <p class="qz-eb">Want the whole plan?</p>
+    <img src="img/haute-dose-cover.jpg" alt="Haute Dose: Body Recomp Ebook cover" width="300" height="388" loading="lazy">
+    <h2>Haute Dose: Body Recomp Ebook</h2>
+    <p>That's your first step. Haute Dose is the first 4 weeks my 1:1 clients start with. Every step for every letter, how to build your plate, how I'd train this month and your plan week by week.</p>
+    <p class="qz-price">$9.99 · Instant download</p>
+    <a class="btn" href="https://the-haute-code.kit.com/products/haute-dose" id="buy">Get Haute Dose</a>
+  </div>
   <h2 class="qz-watch">Watch this <em>first</em></h2>
   <div class="video" id="vsl" data-src="img/vsl.mp4" role="button" tabindex="0" aria-label="Play the video">
       <p class="cover-a"><span class="cover-logo">THE HAUTE CODE</span>Here's how to get<br>the body without<br>giving up your <em>life.</em></p>
