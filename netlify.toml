@@ -1,3 +1,13 @@
 [build]
   publish = "."
   command = ""
+
+[[redirects]]
+  from = "/haute-dose"
+  to = "/files/haute-dose-body-recomp-ebook.pdf"
+  status = 302
+
+[[headers]]
+  for = "/files/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
